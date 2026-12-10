@@ -19,7 +19,7 @@ This project aims to:
 ---
 
 ## 📂 2. Project Architecture & Notebook Workflow
-The main analysis is executed inside [`ChurnAnalytics_DS.ipynb`](./ChurnAnalytics_DS.ipynb), structured into the following key phases:
+The main analysis is executed inside [`KKBox_Customer_Churn_Prediction.ipynb`](./KKBox_Customer_Churn_Prediction.ipynb), structured into the following key phases:
 
 1. **Data Preprocessing & Cleaning:**
    - Handling missing values in `TotalCharges`.
@@ -76,7 +76,7 @@ The main analysis is executed inside [`ChurnAnalytics_DS.ipynb`](./ChurnAnalytic
    ```
 3. **Launch Jupyter Notebook:**
    ```bash
-   jupyter notebook ChurnAnalytics_DS.ipynb
+   jupyter notebook KKBox_Customer_Churn_Prediction.ipynb
    ```
 
 ---
